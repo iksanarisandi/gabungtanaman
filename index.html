@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Game Tanaman - Gabung & Tumbuh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1 class="game-title">🌱 Tanaman Ajaib 🌱</h1>
+            <div class="score-container">
+                <span class="score-label">Skor:</span>
+                <span class="score-value" id="score">0</span>
+            </div>
+        </header>
+
+        <main class="game-main">
+            <section class="inventory-section">
+                <h2 class="section-title">Koleksi Tanaman</h2>
+                <div class="inventory-grid" id="inventory">
+                    <!-- Tanaman akan dimuat di sini -->
+                </div>
+            </section>
+
+            <section class="game-board-section">
+                <h2 class="section-title">Area Bermain</h2>
+                <div class="game-board" id="gameBoard">
+                    <!-- Grid 4x4 untuk mobile -->
+                    <div class="grid-slot" data-slot="0"></div>
+                    <div class="grid-slot" data-slot="1"></div>
+                    <div class="grid-slot" data-slot="2"></div>
+                    <div class="grid-slot" data-slot="3"></div>
+                    <div class="grid-slot" data-slot="4"></div>
+                    <div class="grid-slot" data-slot="5"></div>
+                    <div class="grid-slot" data-slot="6"></div>
+                    <div class="grid-slot" data-slot="7"></div>
+                    <div class="grid-slot" data-slot="8"></div>
+                    <div class="grid-slot" data-slot="9"></div>
+                    <div class="grid-slot" data-slot="10"></div>
+                    <div class="grid-slot" data-slot="11"></div>
+                    <div class="grid-slot" data-slot="12"></div>
+                    <div class="grid-slot" data-slot="13"></div>
+                    <div class="grid-slot" data-slot="14"></div>
+                    <div class="grid-slot" data-slot="15"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="game-footer">
+            <button class="reset-btn" id="resetBtn">🔄 Mulai Ulang</button>
+            <button class="help-btn" id="helpBtn">❓ Bantuan</button>
+        </footer>
+    </div>
+
+    <!-- Modal untuk bantuan -->
+    <div class="modal" id="helpModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2>Cara Bermain</h2>
+            <div class="help-content">
+                <p>🌱 <strong>Drag & Drop:</strong> Seret tanaman ke area bermain</p>
+                <p>🔀 <strong>Gabungkan:</strong> Letakkan 2 tanaman sama di slot yang sama</p>
+                <p>✨ <strong>Evolusi:</strong> Tanaman akan bergabung jadi tanaman baru!</p>
+                <p>🏆 <strong>Skor:</strong> Dapat poin setiap berhasil menggabungkan</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Template untuk tanaman -->
+    <template id="plantTemplate">
+        <div class="plant-item" draggable="true">
+            <div class="plant-visual"></div>
+            <div class="plant-name"></div>
+        </div>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
